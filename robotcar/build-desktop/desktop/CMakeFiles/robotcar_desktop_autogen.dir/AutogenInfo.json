@@ -1,0 +1,167 @@
+{
+	"BUILD_DIR" : "/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/build-desktop/desktop/robotcar_desktop_autogen",
+	"CMAKE_BINARY_DIR" : "/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/build-desktop",
+	"CMAKE_CURRENT_BINARY_DIR" : "/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/build-desktop/desktop",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/desktop",
+	"CMAKE_EXECUTABLE" : "/opt/homebrew/bin/cmake",
+	"CMAKE_LIST_FILES" : 
+	[
+		"/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/desktop/CMakeLists.txt"
+	],
+	"CMAKE_SOURCE_DIR" : "/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar",
+	"CROSS_CONFIG" : false,
+	"DEP_FILE" : "/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/build-desktop/desktop/robotcar_desktop_autogen/deps",
+	"DEP_FILE_RULE_NAME" : "robotcar_desktop_autogen/timestamp",
+	"HEADERS" : 
+	[
+		[
+			"/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/common/Interfaces.h",
+			"Mu",
+			"JCYJFESCNI/moc_Interfaces.cpp",
+			null
+		],
+		[
+			"/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/common/Protocol.h",
+			"Mu",
+			"JCYJFESCNI/moc_Protocol.cpp",
+			null
+		],
+		[
+			"/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/common/Types.h",
+			"Mu",
+			"JCYJFESCNI/moc_Types.cpp",
+			null
+		],
+		[
+			"/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/desktop/comm/CommClients.h",
+			"Mu",
+			"OAICSMGZH2/moc_CommClients.cpp",
+			null
+		],
+		[
+			"/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/desktop/ui/BatchTab.h",
+			"Mu",
+			"UYX5XTB5RZ/moc_BatchTab.cpp",
+			null
+		],
+		[
+			"/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/desktop/ui/MainWindow.h",
+			"Mu",
+			"UYX5XTB5RZ/moc_MainWindow.cpp",
+			null
+		],
+		[
+			"/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/desktop/ui/RecordingTab.h",
+			"Mu",
+			"UYX5XTB5RZ/moc_RecordingTab.cpp",
+			null
+		]
+	],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/build-desktop/desktop/robotcar_desktop_autogen/include",
+	"MOC_COMPILATION_FILE" : "/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/build-desktop/desktop/robotcar_desktop_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : 
+	[
+		"QT_CONCURRENT_LIB",
+		"QT_CORE_LIB",
+		"QT_GUI_LIB",
+		"QT_NETWORK_LIB",
+		"QT_NO_DEBUG",
+		"QT_WIDGETS_LIB"
+	],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/desktop",
+		"/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar",
+		"/opt/homebrew/lib/QtCore.framework/Headers",
+		"/opt/homebrew/lib/QtCore.framework",
+		"/opt/homebrew/share/qt/mkspecs/macx-clang",
+		"/opt/homebrew/include",
+		"/opt/homebrew/lib/QtWidgets.framework/Headers",
+		"/opt/homebrew/lib/QtWidgets.framework",
+		"/opt/homebrew/lib/QtGui.framework/Headers",
+		"/opt/homebrew/lib/QtGui.framework",
+		"/opt/homebrew/lib/QtNetwork.framework/Headers",
+		"/opt/homebrew/lib/QtNetwork.framework",
+		"/opt/homebrew/lib/QtConcurrent.framework/Headers",
+		"/opt/homebrew/lib/QtConcurrent.framework",
+		"/usr/local/include",
+		"/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1",
+		"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include",
+		"/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include",
+		"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include"
+	],
+	"MOC_MACRO_NAMES" : 
+	[
+		"Q_OBJECT",
+		"Q_GADGET",
+		"Q_NAMESPACE",
+		"Q_NAMESPACE_EXPORT",
+		"Q_GADGET_EXPORT",
+		"Q_ENUM_NS"
+	],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : 
+	[
+		"/usr/bin/c++",
+		"-std=gnu++17",
+		"-w",
+		"-dM",
+		"-E",
+		"/opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp"
+	],
+	"MOC_PREDEFS_FILE" : "/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/build-desktop/desktop/robotcar_desktop_autogen/moc_predefs.h",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : [],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 10,
+	"PARSE_CACHE_FILE" : "/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/build-desktop/desktop/CMakeFiles/robotcar_desktop_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "/opt/homebrew/share/qt/libexec/moc",
+	"QT_UIC_EXECUTABLE" : "",
+	"QT_VERSION_MAJOR" : 6,
+	"QT_VERSION_MINOR" : 11,
+	"SETTINGS_FILE" : "/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/build-desktop/desktop/CMakeFiles/robotcar_desktop_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[
+			"/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/common/Protocol.cpp",
+			"Mu",
+			null
+		],
+		[
+			"/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/desktop/comm/CommClients.cpp",
+			"Mu",
+			null
+		],
+		[
+			"/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/desktop/main.cpp",
+			"Mu",
+			null
+		],
+		[
+			"/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/desktop/ui/BatchTab.cpp",
+			"Mu",
+			null
+		],
+		[
+			"/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/desktop/ui/MainWindow.cpp",
+			"Mu",
+			null
+		],
+		[
+			"/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/desktop/ui/RecordingTab.cpp",
+			"Mu",
+			null
+		]
+	],
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

@@ -1,0 +1,7 @@
+/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/build-desktop/CMakeFiles/edit_cache.dir
+/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/build-desktop/CMakeFiles/rebuild_cache.dir
+/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/build-desktop/desktop/CMakeFiles/robotcar_desktop.dir
+/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/build-desktop/desktop/CMakeFiles/edit_cache.dir
+/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/build-desktop/desktop/CMakeFiles/rebuild_cache.dir
+/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/build-desktop/desktop/CMakeFiles/robotcar_desktop_autogen_timestamp_deps.dir
+/Users/danyamrz/Desktop/New folder/vuz/7sem/proga/robotcar/build-desktop/desktop/CMakeFiles/robotcar_desktop_autogen.dir

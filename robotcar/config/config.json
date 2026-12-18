@@ -1,0 +1,82 @@
+{
+    "motors": {
+        "pwmFreqHz": 100,
+        "defaultDuty": 40,
+        "turn90Ms": 1200,
+        "turn90LeftMs": 1200,
+        "turn90RightMs": 1150,
+        "motorTrimPct": 0,
+        "motorTrimBackPct": 0,
+        "cmPerSecondAt80": 22.0,
+        "leftFront": { "in1": 20, "in2": 21, "pwm": 0,  "reverse": true  },
+        "leftRear":  { "in1": 22, "in2": 23, "pwm": 1,  "reverse": false },
+        "rightFront":{ "in1": 24, "in2": 25, "pwm": 12, "reverse": false, "dutyScale": 100, "oneWay": true },
+        "rightRear": { "in1": 26, "in2": 27, "pwm": 13, "reverse": true  }
+    },
+    "ultrasonic": {
+        "trig": 9,
+        "echo": 8,
+        "pollMs": 60,
+        "obstacleCm": 35.0,
+        "maxValidCm": 400.0,
+        "timeoutUs": 50000,
+        "logReadings": true
+    },
+    "cameraServo": {
+        "panPin":  6,
+        "tiltPin": 7,
+        "pwmFreqHz": 50,
+        "panMin":  30,  "panMax":  150, "panInit":  90,
+        "tiltMin": 40,  "tiltMax": 140, "tiltInit": 90,
+        "stepDeg": 20,
+        "stepDelayMs": 60
+    },
+    "ledMatrix": {
+        "sclk": 4, "dio": 14,
+        "rotate90": true,
+        "mirrorH": false,
+        "mirrorV": false,
+        "offsetCols": 0
+    },
+    "oled": {
+        "i2cAddr": "0x3C"
+    },
+    "network": {
+        "ctrlPort":  5051,
+        "videoPort": 5052,
+        "telemPort": 5053,
+        "heartbeatTimeoutMs": 3000,
+        "heartbeatIntervalMs": 500
+    },
+    "camera": {
+        "deviceIndex": 0,
+        "width":  320, "height": 240,
+        "fps": 25,
+        "jpegQualityHigh": 95,
+        "jpegQualityMid":  70,
+        "jpegQualityLow":  50,
+        "scaleHigh": 1.0,
+        "scaleMid":  0.75,
+        "scaleLow":  0.5,
+        "adaptRttMs": 150,
+        "adaptLossPct": 10
+    },
+    "logging": {
+        "ringBufferSize": 4096,
+        "filePath": "/var/log/robotcar.log",
+        "flushIntervalMs": 1000,
+        "streamToMac": true
+    },
+    "recording": {
+        "dir": "recordings",
+        "fps": 8,
+        "jpegQuality": 60,
+        "maxFileMB": 200,
+        "maxFiles": 10
+    },
+    "behavior": {
+        "linkLossReverseMs": 2000,
+        "thereBackMaxForwardMs": 20000,
+        "batchMaxForwardMs": 20000
+    }
+}
